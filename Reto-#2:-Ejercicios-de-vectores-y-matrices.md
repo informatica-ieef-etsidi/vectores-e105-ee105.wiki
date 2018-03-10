@@ -6,7 +6,7 @@
 
 4. Haz un programa que lea 10 números por teclado y los guarde en un vector, luego los copie a otro vector multiplicados por 2 y muestre por pantalla el segundo vector.
 
-5. Haz un programa que rellene un vector con 20 números y se pueda pedir al usuario que diga si está un número concreto.
+5. Haz un programa que rellene un vector con 20 números y se pueda preguntar si está un número concreto introducido por el usuario.
 
 6. Haz un programa que pinte un tablero de ajedrez, los peones con la letra P, las torres con T, los caballos con C, los alfiles con A, el rey con R y la reina con M. Utiliza una matriz para almacenar los datos e imprimirla.
 
